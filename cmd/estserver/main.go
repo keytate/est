@@ -193,7 +193,7 @@ func main() {
 
 	tlsCfg := &tls.Config{
 		MinVersion:       tls.VersionTLS12,
-		CurvePreferences: []tls.CurveID{tls.CurveP521, tls.CurveP384, tls.CurveP256},
+		CurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.CurveP521, tls.CurveP384, tls.CurveP256},
 		ClientAuth:       tls.VerifyClientCertIfGiven,
 		Certificates: []tls.Certificate{
 			{
